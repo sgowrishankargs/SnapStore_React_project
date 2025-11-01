@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #a8e063, #56ab2f);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ----- Card Container ----- */
+.auth-card {
+  background: #fff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  width: 380px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.auth-logo {
+  width: 70px;
+  margin-bottom: 15px;
+}
+
+.auth-header h2 {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.auth-header p {
+  color: #777;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+/* ----- Input Fields ----- */
+.form-group {
+  margin-bottom: 18px;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
+.form-control {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  border: 1px solid #ced4da;
+  transition: 0.3s;
+  font-size: 0.95rem;
+  box-sizing: border-box;
+}
+
+.form-control:focus {
+  border-color: #56ab2f;
+  box-shadow: 0 0 0 0.2rem rgba(86, 171, 47, 0.25);
+}
+
+/* ----- Password Input ----- */
+.password-group {
+  position: relative;
+  width: 100%;
+}
+
+.toggle-password {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+/* ----- Buttons ----- */
+.auth-btn {
+  background: #56ab2f;
+  border: none;
+  color: #fff;
+  padding: 12px;
+  width: 100%;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: 0.3s;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.auth-btn:hover {
+  background: #4c9a29;
+}
+
+/* ----- Divider ----- */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+  color: #aaa;
+  font-size: 0.9rem;
+}
+
+.divider::before,
+.divider::after {
+  content: "";
+  flex: 1;
+  border-bottom: 1px solid #ccc;
+  margin: 0 10px;
+}
+
+/* ----- Text Center Link ----- */
+.text-center {
+  color: #333;
+}
+
+.text-success {
+  color: #56ab2f;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.text-success:hover {
+  text-decoration: underline;
+}

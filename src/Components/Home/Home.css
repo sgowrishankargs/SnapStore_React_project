@@ -1,0 +1,144 @@
+/* Home.css */
+
+/* ----- General Page ----- */
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background: #f8f9fa; /* Light gray/white background */
+}
+
+/* ----- Navbar ----- */
+.navbar-custom {
+  background-color: #fff !important; /* White navbar */
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar-custom .navbar-brand,
+.navbar-custom .nav-link,
+.navbar-custom .btn-outline-light {
+  color: #333 !important;
+}
+
+.navbar-custom .btn-outline-light {
+  border-color: #ddd;
+}
+
+.navbar-custom .ai-chat-btn {
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  color: #fff;
+}
+
+/* ----- Hero Carousel ----- */
+#heroCarousel {
+  height: 90vh;
+  max-height: 800px;
+  overflow: hidden;
+}
+
+.carousel-image-container {
+  position: relative;
+  height: 90vh;
+  max-height: 800px;
+}
+
+.carousel-image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.carousel-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 1;
+}
+
+.carousel-caption {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  padding-bottom: 5rem;
+  text-align: center;
+  color: #fff;
+}
+
+.caption-content h2 {
+  font-weight: 700;
+}
+
+.caption-content p {
+  font-size: 1.1rem;
+}
+
+.caption-content a.btn {
+  margin-top: 1rem;
+}
+
+/* ----- Supermarket Cards ----- */
+.supermarket-section {
+  padding: 50px 0;
+  background: #f8f9fa;
+}
+
+.supermarket-card {
+  background: #fff;
+  border-radius: 10px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  margin-bottom: 20px;
+}
+
+.supermarket-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.supermarket-card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.supermarket-card .card-body h5 {
+  font-weight: 600;
+}
+
+.supermarket-card .card-body p {
+  font-size: 0.9rem;
+}
+
+/* ----- Footer ----- */
+footer {
+  background: #343a40;
+  color: #fff;
+  padding: 40px 0 20px;
+}
+
+footer h5 {
+  font-weight: 600;
+}
+
+footer a {
+  color: #fff;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer .social-icons a {
+  font-size: 1.2rem;
+  margin-right: 10px;
+}
+
+footer address p {
+  font-size: 0.9rem;
+  margin-bottom: 5px;
+}
